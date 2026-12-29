@@ -7,8 +7,8 @@ import { ProjectPlate } from '../components/ProjectPlate';
 
 function ProjectBlock({ project }: { project: ProjectItem }) {
   return (
-    <SectionCard className="flex h-full flex-col gap-5">
-      <div className="group relative overflow-hidden rounded-xl border border-slate-900/10 dark:border-white/10 shadow-xs">
+    <SectionCard className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-8">
+      <div className="group relative w-full shrink-0 overflow-hidden rounded-xl border border-slate-900/10 dark:border-white/10 shadow-xs lg:w-[44%] xl:w-[46%]">
         <div className="transition-transform duration-500 ease-out group-hover:scale-[1.03]">
           <ProjectPlate
             variant={project.plateVariant}
@@ -30,7 +30,7 @@ function ProjectBlock({ project }: { project: ProjectItem }) {
       </div>
 
       <div className="flex flex-1 flex-col gap-3">
-        <h3 className="font-display text-xl font-semibold text-slate-900 dark:text-[#f1f3f4]">
+        <h3 className="font-display text-xl font-semibold text-slate-900 dark:text-[#f1f3f4] md:text-2xl">
           {project.title}
         </h3>
         <ol className="list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-slate-700 dark:text-[#d0d5da]">
@@ -38,7 +38,7 @@ function ProjectBlock({ project }: { project: ProjectItem }) {
             <li key={point}>{point}</li>
           ))}
         </ol>
-        <div className="mt-auto pt-3">
+        <div className="pt-2">
           <a
             href={project.linkUrl}
             target="_blank"
@@ -68,14 +68,13 @@ export function ProjectsPage() {
         <hr className="mt-4 border-slate-900/10 dark:border-white/10" />
       </motion.div>
 
-      <div className="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-2">
+      <div className="flex flex-col gap-7">
         {PROJECTS.map((project, idx) => (
           <motion.div
             key={project.id}
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.06 + idx * 0.08, duration: 0.48, ease: EASE_OUT_EXPO }}
-            className="h-full"
           >
             <ProjectBlock project={project} />
           </motion.div>

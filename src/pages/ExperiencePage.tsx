@@ -18,40 +18,41 @@ export function ExperiencePage() {
         <hr className="mt-4 border-slate-900/10 dark:border-white/10" />
       </motion.div>
 
-      <div className="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-2">
+      <div className="flex flex-col gap-7">
         {EXPERIENCES.map((item, idx) => (
           <motion.div
             key={item.id}
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.06 + idx * 0.09, duration: 0.48, ease: EASE_OUT_EXPO }}
-            className="h-full"
           >
-            <SectionCard className="flex h-full flex-col gap-4">
-              <div>
+            <SectionCard className="flex flex-col gap-5 lg:flex-row lg:items-start lg:gap-10">
+              <div className="lg:w-[32%] lg:shrink-0 lg:border-r lg:border-slate-900/10 lg:pr-8 dark:lg:border-white/10">
                 <h3 className="font-display text-2xl font-semibold leading-snug text-slate-900 dark:text-[#f1f3f4]">
                   {item.title}
                 </h3>
-                <h5 className="mt-2 text-sm font-medium text-slate-500 dark:text-[#9aa2aa]">
+                <h5 className="mt-2.5 text-sm font-medium text-slate-500 dark:text-[#9aa2aa]">
                   {item.dateLabel}
                 </h5>
               </div>
 
-              <div className="space-y-3 border-t border-slate-900/10 dark:border-white/10 pt-4">
-                {item.paragraphs.map((paragraph) => (
-                  <p key={paragraph} className="text-[15px] leading-[1.85] text-slate-700 dark:text-[#d0d5da]">
-                    {paragraph}
-                  </p>
-                ))}
-              </div>
-
-              {item.points && (
-                <ol className="list-disc space-y-2.5 pl-5 pt-1 text-[15px] leading-relaxed text-slate-700 dark:text-[#d0d5da]">
-                  {item.points.map((point) => (
-                    <li key={point}>{point}</li>
+              <div className="flex-1 space-y-4 border-t border-slate-900/10 pt-4 dark:border-white/10 lg:border-t-0 lg:pt-0">
+                <div className="space-y-3">
+                  {item.paragraphs.map((paragraph) => (
+                    <p key={paragraph} className="text-[15px] leading-[1.85] text-slate-700 dark:text-[#d0d5da]">
+                      {paragraph}
+                    </p>
                   ))}
-                </ol>
-              )}
+                </div>
+
+                {item.points && (
+                  <ol className="list-disc space-y-2.5 pl-5 pt-1 text-[15px] leading-relaxed text-slate-700 dark:text-[#d0d5da]">
+                    {item.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ol>
+                )}
+              </div>
             </SectionCard>
           </motion.div>
         ))}
