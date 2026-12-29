@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tusharkanta Palo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="icon" type="image/jpeg" href="profile.jpeg">
+
+  <meta name="google-site-verification" content="tyka3GxKG6cCPWNmsj-15lzSUUSO1dLsYgR5m2kuVbc" />
+</head>
+<body>
+
+  <!-- BACKGROUND SCROLL ANIMATION CANVAS -->
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <span>TP</span> Tusharkanta Palo
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skill">Skills</a></li>
+      <li><a href="#project">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experiences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main id="home" class="hero">
+    <div class="hero-left reveal">
+      <h3>Hello, I’m</h3>
+      <h1>Tusharkanta Palo</h1>
+      <h2>Computer Science Engineering Student & Web Developer</h2>
+      <p>
+        I build practical software projects with HTML, CSS, Python, JavaScript, C and modern web technologies, with a growing focus on AI/ML and problem solving.
+      </p>
+
+      <div class="social-buttons">
+        <a href="https://github.com/tusharkantapalo" target="_blank" class="btn-social">GitHub</a>
+        <a href="https://www.linkedin.com/in/tusharkantapalo/" target="_blank" class="btn-social">LinkedIn</a>
+        <a href="#contact" class="main-btn">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-right reveal">
+      <div class="image-shape">
+        <img src="./profile.jpeg" alt="Tusharkanta Palo" />
+      </div>
+    </div>
+  </main>
+
+  <!-- FLOATING PHOTO CONTAINER -->
+  <div id="floating-photo" class="floating-photo-container">
+    <div class="image-shape">
+      <img src="./profile.jpeg" alt="Tusharkanta Palo" />
+    </div>
+  </div>
+
+  <!-- SECTIONS CONTAINER -->
+  <main class="cards-container">
+    
+    <!-- SECTION 1: ABOUT ME -->
+    <section class="section-row reveal" id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <hr/>
+        <p>
+          I am <strong>TUSHARKANTA PALO</strong>, a B.Tech student in Computer Science and Engineering (CSE) at Silicon Institute of Technology, Bhubaneswar, Odisha.
+        </p>
+
+        <div id="aboutMore" class="more-text">
+          <p>
+            I am passionate about technology, software development, and problem-solving, with interests in Artificial Intelligence, Data Science, and Software Engineering.
+          </p>
+          <p>
+            I have a strong foundation in C, Python, JAVA, Design & Analysis of Algorithm(DAA) and Data Structures & Algorithms (DSA), complemented by hands-on experience with HTML, CSS and JavaScript for building responsive web applications.
+          </p>
+        </div>
+
+        <button class="read-btn" onclick="toggleAbout()" id="aboutBtn">Read More</button>
+      </div>
+      <div class="photo-anchor align-right"></div>
+    </section>
+
+    <!-- SECTION 2: SKILLS -->
+    <section class="section-row reverse reveal" id="skill">
+      <div class="card">
+        <h2>Skills</h2>
+        <hr/>
+        <div class="skills-grid">
+          
+          <div class="skill-category">
+            <h3>Languages</h3>
+            <ul class="skills-list">
+              <li>C</li>
+              <li>Python</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Web Development</h3>
+            <ul class="skills-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Bootstrap (Frame Work)</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>CS Fundamentals</h3>
+            <ul class="skills-list">
+              <li>DSA(Data Structure & Algorithm)</li>
+              <li>DAA(Design & Analysis of Algorithms)</li>
+              <li>OOP(Object Oriented Programming)</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Tools</h3>
+            <ul class="skills-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+
+          <div class="skill-category full-width">
+            <h3>Currently Exploring</h3>
+            <ul class="skills-list horizontal-list">
+              <li>AI/ML</li>
+              <li>Data Science</li>
+              <li>Firebase</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+      <div class="photo-anchor align-left"></div>
+    </section>
+
+    <!-- SECTION 3: PROJECTS -->
+    <section class="section-row reveal" id="project">
+      <div class="card">
+        <h2>Projects</h2>
+        <hr/>
+        
+        <!-- Main Project -->
+        <div class="project-item">
+          <div class="project-preview">
+            <img src="./preview/trauma assesment.png" alt="Trauma assesment Preview" />
+            <div class="project-overlay">
+              <a href="https://sahay-ai.ai.studio/" target="_blank" class="preview-btn">View Live Website</a>
+            </div>
+          </div>
+          <div class="project-details">
+            <h3>SAHAY AI — AI-Assisted Mental Health Support & Self-Screening Platform</h3>
+            <ol class="project-list">
+              <li>PCL-5-based trauma screening with automated scoring and symptom-cluster analysis.</li>
+              <li>AI-assisted insights using Google Gemini for personalized screening summaries.</li>
+              <li>Crisis keyword detection with guidance toward Tele-MANAS (14416) for urgent support.</li>
+              <li>Interactive 5-4-3-2-1 grounding exercise for immediate sensory grounding.</li>
+              <li>Therapist discovery and booking framework supporting modalities like EMDR, IFS and Somatic Experiencing.</li>
+              <li>Full-stack architecture built with React, TypeScript, Node.js/Express, Firebase and Gemini API.</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Hidden / Expandable Projects -->
+        <div id="projectMore" class="more-text">
+          <div class="project-item">
+            <div class="project-preview">
+                <img src="./preview/Chinmayaku Palo.png" alt="Responsive Portfolio Hub Preview" />
+                <div class="project-overlay">
+                <a href="https://chinmayakumarpalo.netlify.app/" target="_blank" class="preview-btn">View Live Website</a>
+                </div>
+            </div>
+            <div class="project-details">
+                <h3>Responsive Portfolio Platform & Content Hub</h3>
+                <ol class="project-list">
+                <li>Responsive UI: Modern, responsive design optimized for mobile, tablet, and desktop.</li>
+                <li>Interactive Sections: Organized skills, education, and projects into clean, intuitive sections.</li>
+                <li>Social & Contact Integration: Integrated LinkedIn, GitHub, and contact form for easy networking.</li>
+                <li>Performance Optimized: Deployed on Netlify for fast, reliable, and seamless performance.</li>
+                <li>Blog Feature: Developing a dedicated platform for publishing and managing technical articles.</li>
+                </ol>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-preview">
+              <img src="./preview/subscription billing engine.png" alt="Subscription Billing Engine Preview" />
+              <div class="project-overlay">
+                <a href="https://github.com/tusharkantapalo/Subscription_billing_engine.git" target="_blank" class="preview-btn">View Code</a>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>Subscription Billing Engine</h3>
+              <ol class="project-list">
+                <li>Developed Python subscription billing engine.</li>
+                <li>Implemented billing, discounts, invoices, payments.</li>
+                <li>Built modular OOP SQLite architecture.</li>
+                <li>Simulated real-world SaaS billing workflows.</li>
+                <li>Concepts used: Python3, SQLite, TDD, OOP, Polymorphism, ABC, Data Classes, Git, GitHub</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-preview">
+              <img src="./preview/personal portfolio website.png" alt="Personal Portfolio Website Preview" />
+              <div class="project-overlay">
+                <a href="https://tusharkantapalo.github.io/personal-portfolio/" target="_blank" class="preview-btn">View Live Website</a>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>Personal Portfolio Website</h3>
+              <ol class="project-list">
+                <li>Designed responsive portfolio using HTML/CSS.</li>
+                <li>Showcased skills, projects, education, contact.</li>
+                <li>Implemented responsive, semantic web design.</li>
+                <li>Integrated GitHub and LinkedIn profiles.</li>
+                <li>Concepts used: JavaScript, HTML5, CSS3, Semantic HTML, Git & GitHub</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <button class="read-btn" onclick="toggleProject()" id="projectBtn">View More Projects</button>
+      </div>
+      <div class="photo-anchor align-right"></div>
+    </section>
+
+    <!-- SECTION 4: EDUCATION -->
+    <section class="section-row reverse reveal" id="education">
+      <div class="card">
+        <h2>Education</h2>
+        <hr/>
+        <div class="education-item">
+          <span>2025 - 2029</span>
+          <h3>B.Tech in Computer Science and Engineering</h3>
+          <p>Silicon Institute of Technology, Bhubaneswar, Odisha</p>
+          <p>CGPA - <strong>9.73</strong></p>
+          <h5>33rd among 878 students</h5>
+        </div>
+
+        <div id="eduMore" class="more-text">
+          <div class="education-item">
+            <span>2023</span>
+            <h3>12th Standard</h3>
+            <p>Saraswati Vidya Mandir H.S. School, Berhampur, Odisha</p>
+            <p><strong>CHSE Board</strong> — 84%</p>
+          </div>
+
+          <div class="education-item">
+            <span>2021</span>
+            <h3>10th Standard</h3>
+            <p>Saraswati Sishu Vidya Mandir, Berhampur, Odisha</p>
+            <p><strong>BSE Board</strong> — 95%</p>
+          </div>
+        </div>
+
+        <button class="read-btn" onclick="toggleEducation()" id="eduBtn">Read More</button>
+      </div>  
+      <div class="photo-anchor align-left"></div>
+    </section>
+
+    <!-- SECTION 5: EXPERIENCES -->
+    <section class="section-row reveal" id="experience">
+      <div class="card">
+        <h2>Experiences</h2>
+        <hr/>
+        
+        <!-- Main Experience Item -->
+        <div class="project-item">
+          <div class="project-details">
+            <h3>Student Intern at Syllogistek Private Limited</h3>
+            <h5>Start Date - 25th May 2026 | End Date - 18th June 2026</h5>
+            <p>During this internship, I gained hands-on experience in Python, Object-Oriented Programming (OOP), Data Structures & Algorithms, SQLite, Git/GitHub, File Handling, Exception Handling, and Software Development through practical assignments and coding sessions.</p>
+            <p>As my final project, I developed a Subscription Billing Engine using Python and Test-Driven Development (TDD), implementing recurring billing, pricing strategies, discounts, tax calculations, invoice generation, payment processing, and subscription lifecycle management.</p>
+          </div>
+        </div>
+
+        <!-- Hidden / Expandable Experiences -->
+        <div id="experienceMore" class="more-text">
+          <div class="project-item">
+            <div class="project-details">
+              <h3>Smart India Hackathon 2026 — Full-Stack Developer</h3>
+              <h5>Date - 19 September 2026</h5>
+              <p>Participated in Smart India Hackathon 2026 as a Full-Stack Developer and contributed to the development of SAHAY AI, a digital mental health support platform.</p>
+              <ol class="project-list">
+                <li>Developed the responsive frontend using React, TypeScript, Tailwind CSS, and Vite.</li>
+                <li>Built the Node.js/Express backend and API layer for secure server-side operations.</li>
+                <li>Integrated Firebase for cloud-based data persistence and application functionality.</li>
+                <li>Implemented PCL-5-based self-screening and automated scoring with symptom-cluster analysis.</li>
+                <li>Integrated Google Gemini API for AI-assisted screening insights and report generation.</li>
+                <li>Developed a crisis-keyword safety layer and an interactive 5-4-3-2-1 grounding exercise.</li>
+                <li>Contributed to the platform architecture, integration, testing, and deployment of the live application.</li>
+                <li>Collaborated with a 6-member multidisciplinary team across AI/ML, research, documentation, and presentation.</li>    
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <button class="read-btn" onclick="toggleExperience()" id="experienceBtn">Read More</button>
+      </div>
+      <div class="photo-anchor align-right"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <div class="card contact reveal" id="contact">
+      <h2>Contact</h2>
+      <p style="text-align: center;">📞 +91 63711 03045</p>
+      <p style="text-align: center;">📩 tusharkantapalo@gmail.com</p>
+      <p style="text-align: center; margin-top: 10px;">
+        <a class="contact-link" href="mailto:tusharkantapalo@gmail.com">Send Email</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Tusharkanta Palo. All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
