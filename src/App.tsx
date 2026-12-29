@@ -15,11 +15,12 @@ import { SkillsPage } from './pages/SkillsPage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { EducationPage } from './pages/EducationPage';
 import { ExperiencePage } from './pages/ExperiencePage';
+import { CertificationsPage } from './pages/CertificationsPage';
 import { ContactPage } from './pages/ContactPage';
 
 import { ThemeProvider } from './context/ThemeContext';
 
-const ROUTE_ORDER = ['/', '/skills', '/projects', '/education', '/experience', '/contact'];
+const ROUTE_ORDER = ['/', '/skills', '/projects', '/education', '/experience', '/certifications', '/contact'];
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -78,6 +79,14 @@ function AnimatedRoutes() {
           element={
             <PageTransition direction={direction}>
               <ExperiencePage />
+            </PageTransition>
+          }
+        />
+        <Route
+          path="/certifications"
+          element={
+            <PageTransition direction={direction}>
+              <CertificationsPage />
             </PageTransition>
           }
         />

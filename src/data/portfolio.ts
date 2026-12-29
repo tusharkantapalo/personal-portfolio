@@ -42,6 +42,14 @@ export interface ExperienceItem {
   primary?: boolean;
 }
 
+export interface CertificationItem {
+  id: string;
+  title: string;
+  date: string;
+  image?: string;
+  primary?: boolean;
+}
+
 export const PROFILE = {
   monogram: 'TP',
   name: 'Tusharkanta Palo',
@@ -64,6 +72,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Projects', to: '/projects' },
   { label: 'Education', to: '/education' },
   { label: 'Experiences', to: '/experience' },
+  { label: 'Certifications', to: '/certifications' },
 ];
 
 export const ABOUT_CONTENT = {
@@ -233,5 +242,25 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Contributed to the platform architecture, integration, testing, and deployment of the live application.',
       'Collaborated with a 6-member multidisciplinary team across AI/ML, research, documentation, and presentation.',
     ],
+  },
+];
+
+export const CERTIFICATIONS: CertificationItem[] = [
+  {
+    id: 'python-foundation-freshman-engineering',
+    title: 'Python Foundation For Freshman Engineering',
+    date: '25th May 2026 – 20th June 2026',
+  },
+  {
+    id: 'sih-internal-round',
+    title: 'Smart India Hackathon(SIH) Internal Round',
+    date: '19th Sept 2026',
+  },
+  {
+    id: 'ieee-minds-2026',
+    title: 'Certificate of Presentation — IEEE MINDS 2026',
+    date: 'November 2026',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/ONLINE_PRESENTATION_CERTIFICATES-102_pages-to-jpg-0001_0a69b707.jpg`,
+    primary: true,
   },
 ];

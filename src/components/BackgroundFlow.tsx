@@ -20,6 +20,7 @@ const ROUTE_FLOW_PRESETS: Record<string, FlowPreset> = {
   '/projects': { x1: '68%', y1: '22%', x2: '18%', y2: '76%', x3: '82%', y3: '82%', speed: 1.1, waveOffset: 3.6 },
   '/education': { x1: '24%', y1: '48%', x2: '78%', y2: '24%', x3: '54%', y3: '86%', speed: 0.9, waveOffset: 4.9 },
   '/experience': { x1: '74%', y1: '58%', x2: '22%', y2: '24%', x3: '48%', y3: '78%', speed: 1.05, waveOffset: 6.1 },
+  '/certifications': { x1: '28%', y1: '36%', x2: '76%', y2: '66%', x3: '50%', y3: '18%', speed: 0.95, waveOffset: 6.8 },
   '/contact': { x1: '50%', y1: '32%', x2: '26%', y2: '74%', x3: '76%', y3: '70%', speed: 0.85, waveOffset: 7.4 },
 };
 

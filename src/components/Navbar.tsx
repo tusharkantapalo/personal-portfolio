@@ -52,7 +52,7 @@ export function Navbar() {
         </Link>
 
         {/* Primary Section Links */}
-        <nav aria-label="Primary navigation" className="font-ui hidden lg:flex items-center gap-7">
+        <nav aria-label="Primary navigation" className="font-ui hidden lg:flex items-center gap-5 xl:gap-7">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item.to);
             return (
