@@ -14,7 +14,7 @@ export default defineConfig(() => {
       process.env.GITHUB_PAGES === 'true'
         ? repoName
           ? githubPagesBase
-          : '/portfolio/'
+          : '/personal-portfolio/'
         : '/',
     plugins: [
       react(),
