@@ -4,10 +4,24 @@ interface ProjectPlateProps {
   variant: ProjectItem['plateVariant'];
   title: string;
   aspect?: 'wide' | 'card';
+  imageSrc?: string;
 }
 
-export function ProjectPlate({ variant, title, aspect = 'card' }: ProjectPlateProps) {
+export function ProjectPlate({ variant, title, aspect = 'card', imageSrc }: ProjectPlateProps) {
   const heightClass = aspect === 'wide' ? 'aspect-[16/9]' : 'aspect-[16/10]';
+
+  if (imageSrc) {
+    return (
+      <div className={`relative ${heightClass} w-full overflow-hidden rounded-xl bg-white dark:bg-[#16191d]`}>
+        <img
+          src={imageSrc}
+          alt={title}
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-cover object-top"
+        />
+      </div>
+    );
+  }
 
   if (variant === 'sahay') {
     return (

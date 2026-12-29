@@ -17,6 +17,7 @@ export interface ProjectItem {
   linkUrl: string;
   points: string[];
   plateVariant: 'sahay' | 'hub' | 'billing' | 'portfolio';
+  previewImage?: string;
   alt: string;
   primary?: boolean;
 }
@@ -113,6 +114,7 @@ export const PROJECTS: ProjectItem[] = [
     linkUrl: 'https://sahay-ai.ai.studio/',
     alt: 'Trauma assesment Preview',
     plateVariant: 'sahay',
+    previewImage: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_2026-12-29_at_8.27.19_PM_7fa0b911.png`,
     primary: true,
     points: [
       'PCL-5-based trauma screening with automated scoring and symptom-cluster analysis.',
@@ -130,6 +132,7 @@ export const PROJECTS: ProjectItem[] = [
     linkUrl: 'https://chinmayakumarpalo.netlify.app/',
     alt: 'Responsive Portfolio Hub Preview',
     plateVariant: 'hub',
+    previewImage: `${import.meta.env.BASE_URL}assets/aistudio/Chinmayaku_Palo_89d90b48.png`,
     points: [
       'Responsive UI: Modern, responsive design optimized for mobile, tablet, and desktop.',
       'Interactive Sections: Organized skills, education, and projects into clean, intuitive sections.',
@@ -145,6 +148,7 @@ export const PROJECTS: ProjectItem[] = [
     linkUrl: 'https://github.com/tusharkantapalo/Subscription_billing_engine.git',
     alt: 'Subscription Billing Engine Preview',
     plateVariant: 'billing',
+    previewImage: `${import.meta.env.BASE_URL}assets/previews/subscription_billing_engine.png`,
     points: [
       'Developed Python subscription billing engine.',
       'Implemented billing, discounts, invoices, payments.',
@@ -154,18 +158,23 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
   {
-    id: 'personal-portfolio-website',
-    title: 'Personal Portfolio Website',
+    id: 'elective-course-adviser',
+    title: 'Elective Course Adviser',
     linkLabel: 'View Live Website',
-    linkUrl: 'https://tusharkantapalo.github.io/personal-portfolio/',
-    alt: 'Personal Portfolio Website Preview',
+    linkUrl: 'https://optionbreaker.ai.studio/',
+    alt: 'Elective Course Adviser Preview',
     plateVariant: 'portfolio',
+    previewImage: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_2026-12-29_at_8.02.25_PM_5861b089.png`,
     points: [
-      'Designed responsive portfolio using HTML/CSS.',
-      'Showcased skills, projects, education, contact.',
-      'Implemented responsive, semantic web design.',
-      'Integrated GitHub and LinkedIn profiles.',
-      'Concepts used: JavaScript, HTML5, CSS3, Semantic HTML, Git & GitHub',
+      'Hackathon: Developed the initial concept during the TCS Technology Day hackathon as a team of five.',
+      'Post-Hackathon Development: Continued working on the project independently after the event to complete the remaining features and make the platform fully functional.',
+      'AI Student Assistant: Integrated an AI-powered chatbot to answer student queries related to courses, workload, and career alignment.',
+      'Scalable Backend: Implemented Firebase for secure user authentication and backend operations.',
+      'Dynamic Database: Used Cloud Firestore for real-time storage of community-contributed courses and student profiles.',
+      'Smart Recommendations: Developed a recommendation system that suggests suitable course combinations based on students\' career goals and CGPA.',
+      'Zero-Conflict Timetabling: Implemented automatic timetable clash detection to ensure conflict-free elective selection.',
+      'Prerequisite Verification: Added an eligibility-checking mechanism to verify academic history and course prerequisites.',
+      'Successful Completion: Transformed the initial hackathon prototype into a fully functional, production-ready full-stack platform.',
     ],
   },
 ];

@@ -10,7 +10,12 @@ function ProjectBlock({ project }: { project: ProjectItem }) {
     <SectionCard className="flex h-full flex-col gap-5">
       <div className="group relative overflow-hidden rounded-xl border border-slate-900/10 dark:border-white/10 shadow-xs">
         <div className="transition-transform duration-500 ease-out group-hover:scale-[1.03]">
-          <ProjectPlate variant={project.plateVariant} title={project.alt} aspect="wide" />
+          <ProjectPlate
+            variant={project.plateVariant}
+            title={project.alt}
+            aspect="wide"
+            imageSrc={project.previewImage}
+          />
         </div>
         <div className="absolute inset-0 flex items-center justify-center bg-white/60 opacity-0 backdrop-blur-md transition-opacity duration-300 group-hover:opacity-100 focus-within:opacity-100 dark:bg-[#121417]/65">
           <a
