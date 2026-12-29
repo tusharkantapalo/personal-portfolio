@@ -78,10 +78,12 @@ export const NAV_ITEMS: NavItem[] = [
 export const ABOUT_CONTENT = {
   title: 'About Me',
   mainParagraph:
-    'I am TUSHARKANTA PALO, a B.Tech student in Computer Science and Engineering (CSE) at Silicon Institute of Technology, Bhubaneswar, Odisha.',
+    'I am a Computer Science and Engineering undergraduate at Silicon Institute of Technology (SIT), Bhubaneswar, passionate about software development, problem-solving, and emerging technologies.',
   moreParagraphs: [
-    'I am passionate about technology, software development, and problem-solving, with interests in Artificial Intelligence, Data Science, and Software Engineering.',
-    'I have a strong foundation in C, Python, JAVA, Design & Analysis of Algorithm(DAA) and Data Structures & Algorithms (DSA), complemented by hands-on experience with HTML, CSS and JavaScript for building responsive web applications.',
+    'I have a strong foundation in C, Python, Java, Data Structures & Algorithms (DSA) and Design & Analysis of Algorithms (DAA), along with working knowledge of HTML, CSS, and JavaScript. I have completed a Python programming internship, gaining hands-on experience in Object-Oriented Programming.',
+    'My project experience includes SAHAY-AI, Elective Course Advisor developed during the TCS Technology Day Hackathon, Subscription Billing Engine built using Python and personal portfolio websites developed for myself and my brother.',
+    'Currently, I am exploring Artificial Intelligence and Machine Learning while strengthening my expertise in software engineering and full-stack development.',
+    'I am always eager to learn, build impactful solutions, collaborate on innovative projects, and grow as a software engineer.',
   ],
 };
 

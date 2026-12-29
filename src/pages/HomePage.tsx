@@ -38,15 +38,6 @@ export function HomePage() {
             {PROFILE.role}
           </motion.h2>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.26, duration: 0.55, ease: EASE_OUT_EXPO }}
-            className="max-w-[60ch] pt-1 text-base leading-[1.85] text-slate-600 dark:text-[#b4bcc4] md:text-[17px]"
-          >
-            {PROFILE.heroParagraph}
-          </motion.p>
-
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -97,9 +88,9 @@ export function HomePage() {
           </h2>
           <hr className="my-5 border-slate-900/10 dark:border-white/10" />
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
+          <div className="space-y-4">
             <p className="text-base leading-[1.85] text-slate-700 dark:text-[#d0d5da]">
-              I am <strong className="font-semibold text-slate-900 dark:text-[#f1f3f4]">TUSHARKANTA PALO</strong>, a B.Tech student in Computer Science and Engineering (CSE) at Silicon Institute of Technology, Bhubaneswar, Odisha.
+              {ABOUT_CONTENT.mainParagraph}
             </p>
             {ABOUT_CONTENT.moreParagraphs.map((paragraph) => (
               <p key={paragraph} className="text-base leading-[1.85] text-slate-700 dark:text-[#d0d5da]">
