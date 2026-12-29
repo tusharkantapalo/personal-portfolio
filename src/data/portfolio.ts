@@ -247,20 +247,22 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
-    id: 'python-foundation-freshman-engineering',
-    title: 'Python Foundation For Freshman Engineering',
-    date: '25th May 2026 – 20th June 2026',
-  },
-  {
-    id: 'sih-internal-round',
-    title: 'Smart India Hackathon(SIH) Internal Round',
-    date: '19th Sept 2026',
-  },
-  {
     id: 'ieee-minds-2026',
     title: 'Certificate of Presentation — IEEE MINDS 2026',
     date: 'November 2026',
     image: `${import.meta.env.BASE_URL}assets/aistudio/ONLINE_PRESENTATION_CERTIFICATES-102_pages-to-jpg-0001_0a69b707.jpg`,
     primary: true,
+  },
+  {
+    id: 'python-foundation-freshman-engineering',
+    title: 'Python Foundation For Freshman Engineering',
+    date: '25th May 2026 – 20th June 2026',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/PYTHON_d71716fa.jpg`,
+  },
+  {
+    id: 'sih-internal-round',
+    title: 'Smart India Hackathon(SIH) Internal Round',
+    date: '19th Sept 2026',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/SIH_page-0001_ecad7518.jpg`,
   },
 ];
